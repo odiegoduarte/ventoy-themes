@@ -13,10 +13,12 @@
 1. Baixe o arquivo compactado do tema.
 2. Extraia o conteúdo do arquivo.
 3. Copie a pasta `ventoy` para a raiz da partição do seu dispositivo USB, onde estão armazenadas as ISOs.
+
 **Inglês**
 1. Download the theme archive.
 2. Extract the contents.
-3. Copy the `ventoy` folder to the root of your USB drive, where your ISO files are stored.
+3. Copy the `ventoy` folder to the root of your USB drive, where your ISO files are stored..
+
 <br> 
 
 - ## Downloads Themes
@@ -45,4 +47,3 @@ f you enjoy my themes and would like to support my work, you can buy me a coffee
 [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/odiegoduarte)
 
 <br><br> 
-
