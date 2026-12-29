@@ -8,13 +8,23 @@
 
 <br> 
 
-- ### Install
-  - **PT-BR** Extraia o arquivo compactado e copie a pasta Ventoy para a raiz da partição onde estão seus ISOs.
-  - **ENG** Extract the compressed file and copy the Ventoy folder to the root of the partition where your ISOs are located.
-
+- ## Installation
+- **Português**
+  1. Baixe o arquivo compactado do tema.
+  2. Extraia o conteúdo do arquivo.
+  3. Copie a pasta `ventoy` para a raiz da partição do seu dispositivo USB, onde estão armazenadas as ISOs.
+- **Inglês**
+  1. Download the theme archive.
+  2. Extract the contents.
+  3. Copy the `ventoy` folder to the root of your USB drive, where your ISO files are stored.
 <br> 
 
-- ### Tools I use to create themes
+- ## Downloads Themes
+  - [Pling](https://www.pling.com/u/diegoduarte)  
+  - [Github](https://github.com/odiegoduarte/ventoy-themes/releases) 
+<br> 
+
+- ## Tools & Resources 
   - [Inkscape](https://inkscape.org/)  
   - [GIMP](https://www.gimp.org/)  
   - [G-MIC](https://gmic.eu/index.html)  
@@ -24,14 +34,14 @@
 
 <br> 
 
-- ### Links
-  - [Ventoy Website](https://www.ventoy.net/en/index.html)  
-  - [Pling](https://www.pling.com/u/diegoduartegoogle.com)  
+- ## Links
+  - [Ventoy official Website](https://www.ventoy.net/en/index.html)  
+  - [My Pling Profile](https://www.pling.com/u/diegoduarte)  
 
 <br> 
 
-- ### Support
- If you enjoy my themes and would like to support my work, you can buy me a coffee. ☕
- [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/odiegoduarte) 
+- ## Support
+f you enjoy my themes and would like to support my work, you can buy me a coffee. ☕
+[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/odiegoduarte)
 
 <br><br> 
